@@ -4,6 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Tahajjud &amp; Witir — Bacaan Shalat Lengkap · Tahajjud &amp; Witr Guide</title>
+<script id="ti-shared">/* Taman Ilmu: settings shared by all pages, kept until changed */
+(function(){try{var L=window.localStorage,P=Storage.prototype,set=P.setItem,M={'tw_en':['ti_lang',function(v){return v==='1'?'en':'id'},function(s){return s==='en'?'1':'0'}],'tw_dark':['ti_dark',function(v){return v},function(s){return s}],'tw_no-tl':['ti_translit',function(v){return v},function(s){return s}]};
+for(var k in M){var s=L.getItem(M[k][0]);if(s!==null)set.call(L,k,M[k][2](s));}
+P.setItem=function(k,v){set.call(this,k,v);try{if(this===L&&M.hasOwnProperty(k))set.call(L,M[k][0],M[k][1](String(v)));}catch(e){}};
+}catch(e){}})();</script>
 <meta name="description" content="Panduan bacaan shalat Tahajjud (2 rakaat) dan Witir (2 + 1 rakaat): teks Arab, transliterasi, terjemah Indonesia &amp; English, audio untuk setiap bacaan Arab, mode hafalan, dan catatan fikih qunut." />
 <meta name="application-name" content="Tahajjud &amp; Witir" />
 <meta name="apple-mobile-web-app-title" content="Tahajjud &amp; Witir" />
@@ -183,18 +188,20 @@ footer p{margin:4px 0}.f-main{font-weight:600;color:var(--ink)}footer p{font-siz
 @media (max-width:560px){ :root{--ar-size:26px} .tg{padding:4px 9px;font-size:12px} .sep{display:none} .bar .inner{gap:5px;padding:6px 8px} .hero h1{font-size:22px} .card{padding:14px 12px 6px} }
 @media print{.bar,.play,.ctrl,.toc,.stepbar,.tg.mini{display:none!important} body.hafalan .ar{filter:none} body{background:#fff} .card{box-shadow:none;break-inside:avoid-page}}
 </style>
+
 <style id="ti-css">
 .ti-back{text-align:center;margin:10px 0 14px;font-family:inherit}
 .ti-back a{display:inline-block;padding:6px 16px;border:1.5px solid currentColor;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;line-height:1.4}
 .ti-back a:hover{opacity:.8}
 .ti-back.ti-bottom{margin:18px 0 8px}
+.container .ti-top{text-align:left;margin:2px 0 12px}
+@media (max-width:480px){.container .ti-top a{font-size:13px;padding:5px 12px}.container .ti-top .ti-x{display:none}}
 .container:has(#english-content.hidden) .ti-en,.container:has(#indonesian-content.hidden) .ti-id{display:none}
 @media print{.ti-back{display:none}}
 </style>
 </head>
 <body>
-
-<p class="ti-back ti-top"><a href="https://h2oesman.github.io/Taman_Ilmu/"><span data-l="id">← Kembali ke Taman Ilmu</span><span data-l="en">← Back to Garden of Knowledge</span></a></p>
+<p class="ti-back ti-top"><a href="https://h2oesman.github.io/Taman_Ilmu/" data-no-popup><span data-l="id">← Kembali ke Taman Ilmu</span><span data-l="en">← Back to Garden of Knowledge</span></a></p>
 <header class="hero">
   <div class="bism">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</div>
   <h1><span data-l="id">Bacaan Shalat Tahajjud, Witir &amp; Dhuha</span><span data-l="en">Tahajjud, Witr &amp; Duha Prayer Guide</span></h1>
@@ -231,9 +238,9 @@ footer p{margin:4px 0}.f-main{font-weight:600;color:var(--ink)}footer p{font-siz
 
 
   <!-- SEQUENCE -->
-  <nav class="toc-box" id="urutan" aria-label="Daftar Isi / Contents">
-    <button class="toc-header" id="tocHeader" aria-expanded="false" aria-controls="tocContent">
-      <span class="toc-title">☰ <span data-l="id">Daftar Isi:</span><span data-l="en">Contents:</span> <span class="toc-tag"><span data-l="id">Mulai di Sini (Klik untuk Membuka)</span><span data-l="en">Start Here (Click to Open)</span></span></span>
+  <nav class="toc-box toc-open" id="urutan" aria-label="Daftar Isi / Contents">
+    <button class="toc-header" id="tocHeader" aria-expanded="true" aria-controls="tocContent">
+      <span class="toc-title">☰ <span data-l="id">Daftar Isi:</span><span data-l="en">Contents:</span> <span class="toc-tag"><span data-l="id">Mulai di Sini</span><span data-l="en">Start Here</span></span></span>
       <span class="toc-chevron" aria-hidden="true">▾</span>
     </button>
     <div class="toc-content" id="tocContent"></div>
@@ -315,7 +322,7 @@ footer p{margin:4px 0}.f-main{font-weight:600;color:var(--ink)}footer p{font-siz
     <p class="f-meta"><span data-l="id">Teks Al-Qur'an: Mushaf Utsmani (Ensiklopedia Al-Qur'an Al-Karim) · Terjemah: Kemenag RI &amp; Saheeh International · Rujukan hadits diperiksa di sunnah.com</span><span data-l="en">Qur'an text: Uthmani script (Noble Qur'an Encyclopedia) · Translations: Kemenag RI &amp; Saheeh International · Hadith references checked on sunnah.com</span></p>
     <p class="f-dua"><span data-l="id">🤲 Dengan rendah hati kami memohon kepada Allah agar menerima usaha ini dari kami, mengampuni segala kekurangan dan kesalahan manusiawi di dalam halaman-halaman ini, serta menjadikannya sumber manfaat bagi seluruh penuntut ilmu (<span lang="ar" class="f-ar">طُلَّابُ الْعِلْمِ</span>, <i>ṭullāb al-ʿilm</i>). Masukan dan saran selalu kami sambut dengan senang hati demi perbaikan yang berkelanjutan.</span><span data-l="en">🤲 We humbly ask Allah to accept this effort from us, to forgive every shortcoming and human error in these pages, and to make it a source of benefit for all seekers of knowledge (<span lang="ar" class="f-ar">طُلَّابُ الْعِلْمِ</span>, <i>ṭullāb al-ʿilm</i>). Feedback and suggestions are always warmly welcomed for continuous improvement.</span></p>
     <p class="f-links"><a href="Quran_30_Juz.html">Al-Qur'an 30 Juz — Belajar &amp; Menghafal</a></p>
-    <p class="ti-back ti-bottom"><a href="https://h2oesman.github.io/Taman_Ilmu/"><span data-l="id">← Kembali ke Taman Ilmu</span><span data-l="en">← Back to Garden of Knowledge</span></a></p>
+    <p class="ti-back ti-bottom"><a href="https://h2oesman.github.io/Taman_Ilmu/" data-no-popup><span data-l="id">← Kembali ke Taman Ilmu</span><span data-l="en">← Back to Garden of Knowledge</span></a></p>
   </footer>
 </main>
 

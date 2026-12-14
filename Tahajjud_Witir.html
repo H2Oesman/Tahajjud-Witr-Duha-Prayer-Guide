@@ -226,7 +226,7 @@ footer p{margin:4px 0}.f-main{font-weight:600;color:var(--ink)}footer p{font-siz
       <option value="1">1×</option><option value="3">3×</option><option value="5">5×</option><option value="7">7×</option><option value="0">∞</option>
     </select></label>
     <label class="tg">⏩ <select id="rate" aria-label="Speed">
-      <option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option>
+      <option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option>
     </select></label>
     <button class="tg" id="printBtn">📄 <span data-l="id">Simpan PDF</span><span data-l="en">Save PDF</span></button>
     <button class="tg" id="stopAll">⏹ <span data-l="id">Stop</span><span data-l="en">Stop</span></button>
@@ -756,7 +756,9 @@ $('#aMinus').onclick=()=>{arSize=Math.max(18,arSize-2);applyAr();};
 $('#aPlus').onclick=()=>{arSize=Math.min(52,arSize+2);applyAr();};
 const savedRep = store.get('tw_rep'); if(savedRep!==null) $('#rep').value = savedRep;
 $('#rep').onchange = e=>store.set('tw_rep',e.target.value);
-$('#rate').onchange = e=>{ player.playbackRate = rate(); };
+(function(){ let v=null; try{ v=localStorage.getItem('ti_speed'); }catch(e){}
+  if(v && [...$('#rate').options].some(o=>o.value===v)) $('#rate').value=v; player.defaultPlaybackRate = player.playbackRate = rate(); })();
+$('#rate').onchange = e=>{ player.defaultPlaybackRate = player.playbackRate = rate(); try{ localStorage.setItem('ti_speed', $('#rate').value); }catch(e){} };
 $('#stopAll').onclick = stopAll;
 const sc = o => window.scrollTo(Object.assign({behavior:'smooth'}, o));
 $('#scrollUp').onclick   = ()=>window.scrollBy({top:-window.innerHeight*0.85, behavior:'smooth'});

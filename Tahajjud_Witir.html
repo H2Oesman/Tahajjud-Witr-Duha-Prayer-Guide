@@ -104,8 +104,9 @@ body.dark .play.on{color:#08130f}
 .verse .play{width:32px;height:32px;font-size:13px;margin-top:8px}
 
 /* toggles affecting display */
-body.no-tr .tr{display:none}
-body.no-tl .tl{display:none}
+/* .tr holds the transliteration, .tl the translation: each button hides only its own line */
+body.no-tl .tr{display:none}
+body.no-tr .tl{display:none}
 body.hafalan .ar{filter:blur(7px);cursor:pointer;user-select:none}
 body.hafalan .ar.reveal{filter:none}
 body.hafalan .hafalan-tip{display:block}
